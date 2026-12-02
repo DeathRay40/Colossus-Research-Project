@@ -10,7 +10,7 @@ from getpass import getpass
 from datetime import datetime, timezone
 
 # ==================================================
-# COLossUS / MEMPHIS RESEARCH COLLECTOR
+# COLOSSUS / MEMPHIS RESEARCH COLLECTOR
 # ==================================================
 
 START_DATE = "2024-05-01T00:00:00Z"
